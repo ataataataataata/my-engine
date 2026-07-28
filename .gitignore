@@ -1,0 +1,23 @@
+# Build files
+build/
+cmake-build-*/
+
+# IDE files
+.vscode/
+.idea/
+
+# Visual Studio
+.vs/
+
+# Compiled files
+*.exe
+*.dll
+*.o
+*.obj
+*.lib
+
+# CMake generated
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
